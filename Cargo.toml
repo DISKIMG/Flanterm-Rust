@@ -1,0 +1,11 @@
+[package]
+name = "flanterm"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "BSD-2-Clause"
+description = "A small terminal emulator with a framebuffer backend"
+
+[lib]
+name = "flanterm"
+path = "src/lib.rs"
