@@ -1,8 +1,8 @@
 [package]
-name = "flanterm"
+name = "flanterm-rust"
 version = "0.1.0"
 edition = "2021"
-rust-version = "1.70"
+rust-version = "1.101"
 license = "BSD-2-Clause"
 description = "A small terminal emulator with a framebuffer backend"
 
